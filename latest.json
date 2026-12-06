@@ -1,41 +1,41 @@
 {
-  "version": "0.73.0",
-  "date": "2026-12-06",
+  "version": "0.74.3",
+  "date": "2026-12-07",
   "platforms": {
     "macos": {
-      "version": "0.73.0",
-      "file": "CarCad-0.73.0-macOS.dmg",
-      "size": 137620099,
-      "sha256": "1347f0f93d00f5d29058ae7426cae3880de686ee923c0dfc271cafb3622815b7",
-      "url": "https://github.com/scottmeddings/carcad-downloads/releases/download/v0.73.0/CarCad-0.73.0-macOS.dmg"
+      "version": "0.74.3",
+      "file": "CarCad-0.74.3-macOS.dmg",
+      "size": 138381929,
+      "sha256": "e5a98621f4ae9089be153cfa603665df11a255373d0af4dd08db9de010a6ce73",
+      "url": "https://github.com/scottmeddings/carcad-downloads/releases/download/v0.74.3/CarCad-0.74.3-macOS.dmg"
     },
     "windows-arm64": {
-      "version": "0.73.0",
-      "file": "CarCad-0.73.0-Windows-ARM64-Setup.exe",
-      "size": 253433719,
-      "sha256": "6a655c1ae8739529c4294091b37109d29ab68e100d6ddc90213c35cd3fdb466d",
-      "url": "https://github.com/scottmeddings/carcad-downloads/releases/download/v0.73.0/CarCad-0.73.0-Windows-ARM64-Setup.exe"
+      "version": "0.74.3",
+      "file": "CarCad-0.74.3-Windows-ARM64-Setup.exe",
+      "size": 253624773,
+      "sha256": "0e2cdd5827ad32fca44aa76f5cc6923e08ab7ba74d2f6d879d6bbda3c719ad37",
+      "url": "https://github.com/scottmeddings/carcad-downloads/releases/download/v0.74.3/CarCad-0.74.3-Windows-ARM64-Setup.exe"
     },
     "windows-x64": {
-      "version": "0.73.0",
-      "file": "CarCad-0.73.0-Windows-x64-Setup.exe",
-      "size": 273942431,
-      "sha256": "6565f9fc4dfb4d6d63ee3c41c87d52e9be106368c1063d83a6acc12a3340f324",
-      "url": "https://github.com/scottmeddings/carcad-downloads/releases/download/v0.73.0/CarCad-0.73.0-Windows-x64-Setup.exe"
+      "version": "0.74.3",
+      "file": "CarCad-0.74.3-Windows-x64-Setup.exe",
+      "size": 274107001,
+      "sha256": "b6193c26c92c412f563b4bb350b5841b44b81b1a1a31ddf1d7b70676ecbcb19f",
+      "url": "https://github.com/scottmeddings/carcad-downloads/releases/download/v0.74.3/CarCad-0.74.3-Windows-x64-Setup.exe"
     },
     "linux-x64": {
-      "version": "0.73.0",
-      "file": "CarCad-0.73.0-linux-x64.AppImage",
-      "size": 40114680,
-      "sha256": "bee8e53a3bd8cf6a36802f623d10db3728ad3a97f5edc45ea6dac8dea4a8786c",
-      "url": "https://github.com/scottmeddings/carcad-downloads/releases/download/v0.73.0/CarCad-0.73.0-linux-x64.AppImage"
+      "version": "0.74.3",
+      "file": "CarCad-0.74.3-linux-x64.AppImage",
+      "size": 40446456,
+      "sha256": "f2aedd0558b372e445a86f3053b6011e86cf2a2c8c401c3f092a41fe7bb46268",
+      "url": "https://github.com/scottmeddings/carcad-downloads/releases/download/v0.74.3/CarCad-0.74.3-linux-x64.AppImage"
     },
     "linux-snap": {
-      "version": "0.73.0",
-      "file": "carcad_0.73.0_amd64.snap",
-      "size": 36397056,
-      "sha256": "c82e3fa13523d8beb68af1b4a4e7b16887d76989cb31dd596b281c2e5ace3d1b",
-      "url": "https://github.com/scottmeddings/carcad-downloads/releases/download/v0.73.0/carcad_0.73.0_amd64.snap"
+      "version": "0.74.3",
+      "file": "carcad_0.74.3_amd64.snap",
+      "size": 36708352,
+      "sha256": "4746ffb52834e0ad1167fa41fd681ca97204beefb5dc17a3aecf46365d25864c",
+      "url": "https://github.com/scottmeddings/carcad-downloads/releases/download/v0.74.3/carcad_0.74.3_amd64.snap"
     }
   }
 }

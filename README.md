@@ -12,6 +12,6 @@ Installers are attached to each GitHub Release, not committed to the repository.
 
 | Platform | Version |
 |---|---|
-| macOS (Apple silicon) | 0.74.3 |
-| Linux x64 (AppImage, .deb, snap) | 0.74.3 |
-| Windows ARM64 / x64 | 0.74.3 |
+| macOS (Apple silicon) | 0.74.4 |
+| Linux x64 (AppImage, .deb, snap) | 0.74.4 |
+| Windows ARM64 / x64 | 0.74.4 |
